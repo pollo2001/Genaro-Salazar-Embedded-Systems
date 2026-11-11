@@ -1,11 +1,11 @@
 # **Genaro Salazar Ruiz**
-### Systems-Level Embedded & RF Engineer 📡⚡️
+### Wireless Hardware & RF Engineer 📡⚡️
 
 ---
 
 ## **Professional Summary**
 
-Electrical Engineer and M.S. candidate in **Wireless Embedded Systems** (UC San Diego, 2027) specializing in **embedded firmware, RF systems, and real-time DSP/control**.  
+Wireless Hardware Engineer and M.S. candidate in **Wireless Embedded Systems** (UC San Diego, 2027) specializing in **embedded firmware, RF systems, and real-time DSP/control**.  
 
 Over **three years of hands-on experience** building and optimizing hardware-driven systems — from low-power oceanographic platforms to precision RF synthesizers.  
 
