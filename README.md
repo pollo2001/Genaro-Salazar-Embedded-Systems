@@ -1,5 +1,5 @@
 # **Genaro Salazar Ruiz**
-### Wireless and RF Hardware Engineer 📡⚡️
+### Wireless Hardware Engineer 📡
 
 ---
 
