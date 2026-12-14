@@ -37,7 +37,6 @@ Precision-built systems demonstrating control-loop accuracy, power optimization,
 **Repository:** [Low-Power-Logger](https://github.com/pollo2001/Low-Power-Logger)  
 **Context:** Firmware developed for **UCSD’s Multiscale Ocean Dynamics Lab**, supporting extended oceanographic research deployments.  
 - Architected a highly scalable DMA/LDMA-driven UART logging framework utilizing hardware compares, allowing the MCU to remain in deep-sleep (EM2) while maintaining microsecond-level timing.
-- Achieved >90% power reduction through interrupt-based packet collection and peripheral wake-on-UART design.
 - Achieved **>90% power reduction** through interrupt-based packet collection and peripheral wake-on-UART design.  
 - Validated on **field-deployed sensor platforms** requiring deterministic timing and multi-day uptime.  
 - **NDA-compliant sanitized release.**
